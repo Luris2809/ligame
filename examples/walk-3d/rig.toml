@@ -1,0 +1,28 @@
+[project]
+name = "walk-3d"
+core = "0.1"
+addr = "127.0.0.1:7700"
+
+[packages]
+clock-fixed = { path = "../../packages/clock-fixed" }
+input-kbd   = { path = "../../packages/input-kbd" }
+move-3d     = { path = "../../packages/move-3d" }
+cam-follow  = { path = "../../packages/cam-follow" }
+view-3d-web = { path = "../../packages/view-3d-web" }
+
+[[entities]]
+id = "ground"
+"std.transform.v1" = { pos = [0, 0, 0], rot = [0, 0, 0], scale = [1, 1, 1] }
+"std.mesh.v1"      = { kind = "plane", size = [20, 0.1, 20], color = "#334155" }
+
+[[entities]]
+id = "player"
+"std.transform.v1" = { pos = [0, 0.5, 0], rot = [0, 0, 0], scale = [1, 1, 1] }
+"std.mesh.v1"      = { kind = "box", size = [1, 1, 1], color = "#4ade80" }
+"tag.controllable" = true
+
+[[entities]]
+id = "main_cam"
+"std.transform.v1" = { pos = [0, 6, 10], rot = [0, 0, 0], scale = [1, 1, 1] }
+"std.camera.v1"    = { active = true, fov_deg = 60.0, look_at = [0, 0.5, 0] }
+"cam.target"       = "player"

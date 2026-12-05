@@ -1,0 +1,15 @@
+[package]
+name = "rig-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rig"
+path = "src/main.rs"
+
+[dependencies]
+rig-proto = { path = "../rig-proto" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "process", "signal", "sync", "time"] }
+serde_json = "1"
+toml = "0.8"
+clap = { version = "4", features = ["derive"] }

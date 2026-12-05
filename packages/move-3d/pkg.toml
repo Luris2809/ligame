@@ -1,0 +1,12 @@
+[package]
+name = "move-3d"
+version = "0.1.0"
+description = "Integrates std.input.axis.v1 and sys.tick into std.transform.v1"
+provides = ["movement-3d"]
+
+[contracts]
+reads = ["sys.tick", "std.input.axis.v1", "std.transform.v1", "tag.controllable"]
+writes = ["std.transform.v1"]
+
+[runtime]
+cmd = ["cargo", "run", "--quiet"]

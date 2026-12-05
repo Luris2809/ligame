@@ -1,0 +1,12 @@
+[package]
+name = "clock-fixed"
+version = "0.1.0"
+description = "Emits sys.tick at a fixed 60Hz interval"
+provides = ["clock"]
+
+[contracts]
+reads = []
+writes = ["sys.tick"]
+
+[runtime]
+cmd = ["cargo", "run", "--quiet"]

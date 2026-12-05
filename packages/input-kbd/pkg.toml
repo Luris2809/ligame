@@ -1,0 +1,12 @@
+[package]
+name = "input-kbd"
+version = "0.1.0"
+description = "Converts sys.key events into normalized std.input.axis.v1 vectors"
+provides = ["input-axis"]
+
+[contracts]
+reads = ["sys.key"]
+writes = ["std.input.axis.v1"]
+
+[runtime]
+cmd = ["python3", "main.py"]

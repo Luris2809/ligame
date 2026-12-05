@@ -1,0 +1,7 @@
+/core/target/
+/packages/*/target/
+/packages/*/node_modules/
+__pycache__/
+*.pyc
+.rig/
+*.log

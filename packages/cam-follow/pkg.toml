@@ -1,0 +1,12 @@
+[package]
+name = "cam-follow"
+version = "0.1.0"
+description = "Tracks cam.target entity and updates camera transform and look_at"
+provides = ["camera-controller"]
+
+[contracts]
+reads = ["std.transform.v1", "std.camera.v1", "cam.target"]
+writes = ["std.transform.v1", "std.camera.v1"]
+
+[runtime]
+cmd = ["python3", "main.py"]

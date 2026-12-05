@@ -1,0 +1,12 @@
+[package]
+name = "view-3d-web"
+version = "0.1.0"
+description = "Browser-based 3D renderer daemon via WebSocket and Three.js"
+provides = ["renderer-3d", "input-source-key"]
+
+[contracts]
+reads  = ["std.transform.v1", "std.mesh.v1", "std.camera.v1"]
+writes = ["sys.key"]
+
+[runtime]
+cmd = ["node", "server.js"]
